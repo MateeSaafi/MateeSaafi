@@ -1,4 +1,4 @@
-![Pixel art of a rooftop desk overlooking Kabul at dusk, with a laptop, a glass of tea, and a ledger](./kabul.png)
+[![Kaata — A digital ledger for Afghan shopkeepers](./kaata-cover.png)](https://kaata.af/)
 
 # Hi, I’m Matee Saafi
 
