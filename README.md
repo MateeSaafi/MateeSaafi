@@ -2,7 +2,7 @@
 
 # Hi, I’m Matee Saafi
 
-I’m a full-stack developer in Kabul, Afghanistan. I’m building **[Kaata](https://kaata.af/)**, a digital ledger for Afghan shopkeepers. They use it to track sales on credit, record repayments, and share statements over WhatsApp.
+I’m the founder of **[Kaata](https://kaata.af/)**, a digital ledger for Afghan shopkeepers. I write the code, keep the service running, and go shop to shop in Kabul to sell it.
 
 ### What happens when the internet cuts out?
 
