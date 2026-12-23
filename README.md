@@ -1,12 +1,12 @@
-[![Kaata — A digital ledger for Afghan shopkeepers](./kaata-cover.png)](https://kaata.af/)
+[![Kaata — Notes for money you lend or borrow](./kaata-cover.png)](https://kaata.af/)
 
 # Hi, I’m Matee Saafi
 
-I’m the founder of **[Kaata](https://kaata.af/)**, a digital ledger for Afghan shopkeepers. I write the code, keep the service running, and go shop to shop in Kabul to sell it.
+I founded **[Kaata](https://kaata.af/)**, a notes app for money you lend or borrow. I write the code, keep the service running, and sell Kaata door to door.
 
 ### What happens when the internet cuts out?
 
-On mobile, shopkeepers can keep recording sales offline in their personal ledgers. On the web, the server might save a sale just as the connection drops. If the shopkeeper tries again, [Kaata reuses the original transaction ID](https://github.com/Kaata-af/kaata/blob/43e436dacead77ae6b128ca05bc947e047ebc8ba/apps/web/src/lib/web-transactions.test.ts#L320-L335) so the sale only appears once.
+On mobile, you can record repayments offline. On the web, the server might save an entry just as your connection drops. If you try again, [Kaata reuses the original transaction ID](https://github.com/Kaata-af/kaata/blob/43e436dacead77ae6b128ca05bc947e047ebc8ba/apps/web/src/lib/web-transactions.test.ts#L320-L335) so the entry only appears once.
 
 ### [Explore the code](https://github.com/Kaata-af/kaata)
 
